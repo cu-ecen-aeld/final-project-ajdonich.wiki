@@ -23,8 +23,8 @@ I plan to employ a device tree overlay, which has been discussed but not use in 
 I will likely copy/paste some basic structure from my own implementation of aesd-char-driver. I might borrow some of the assignment-6 yocto build scripts or other basic GitHub configuration.
 
 # Source Code Organization
-The Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-ajdonich]()  
-The SPI driver module will be hosted at [https://github.com/ajdonich/spi-device-driver]()   
+The Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-ajdonich](https://github.com/cu-ecen-aeld/final-project-ajdonich)  
+The SPI driver module will be hosted at [https://github.com/ajdonich/spi-device-driver](https://github.com/ajdonich/spi-device-driver)   
 For now I plan to bundle the user space example graphics application within the SPI driver repo.
 
 # Team project members:

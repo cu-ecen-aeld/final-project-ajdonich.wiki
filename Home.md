@@ -27,8 +27,8 @@ The Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-pr
 The SPI driver module will be hosted at [https://github.com/ajdonich/spi-device-driver]()   
 For now I plan to bundle the user space example graphics application within the SPI driver repo.
 
-## Team project members:
+# Team project members:
 AJ Donich (me) - solo developer for all parts of the project
 
-## Schedule Page
+# Schedule Page
 [Project Schedule](./Project-Schedule.md)   

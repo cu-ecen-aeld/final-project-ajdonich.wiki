@@ -1,5 +1,7 @@
 # Project Overview
-Implement an SPI driver deployed on Raspberry Pi for a small TFT LCD display. Include file nodes in `/dev` and/or `/sys` to enable user space read/write access to the display. Implement an example user space appliction that reads and writes to the display through the driver, as a stretch goal perhaps including some graphics functions such as exporting jpeg files from the display and streaming looping gif files onto the display.
+
+## Goals and Motivation
+Implement an SPI driver deployed on Raspberry Pi for a small TFT LCD display. Include file nodes in `/dev` and/or `/sys` to enable user space read/write access to the display. Implement an example user space application that reads and writes to the display through the driver, as a stretch goal perhaps including some graphics functions such as exporting jpeg files from the display and streaming looping gif files onto the display. I was motivated to choose an SPI driver for this project because it is a gold-standard embedded interface protocol that would be challenge enough and broadly applicable to other devices/systems.
 
 ![spi_driver_diagram](https://github.com/ajdonich/spi-device-driver/blob/main/spi-driver-diagram.png)
 
@@ -10,7 +12,8 @@ Yocto
 Embedded Linux platform: [Raspberry Pi 4 Model B](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf)  
 SPI drivable device: [ILI9341 240x320 TFT LCD Display](https://cdn-shop.adafruit.com/datasheets/ILI9341.pdf)  
   
-(I currently own both of these pieces of hardware. I might also emulate [Raspberry Pi in QEMU](https://www.qemu.org/docs/master/system/arm/raspi.html) for initial dev.)
+I currently own both of these pieces of hardware. Raspberry Pi is supported by Yocto and I am writing the module for the TFT display.  
+Note: I might also emulate [Raspberry Pi in QEMU](https://www.qemu.org/docs/master/system/arm/raspi.html) (also supported by Yocto) for initial dev.
 
 ## Open Source Projects Used
 In the user space example graphics application I will probably use [OpenCV](https://github.com/opencv/opencv), [libjpeg](https://libjpeg.sourceforge.net/) or [stb](https://github.com/nothings/stb).

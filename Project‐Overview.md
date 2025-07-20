@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Project Overview
 Implement an SPI driver deployed on Raspberry Pi for a small TFT LCD display. Include file nodes in `/dev` and/or `/sys` to enable user space read/write access to the display. Implement an example user space appliction that reads and writes to the display through the driver, as a stretch goal perhaps including some graphics functions such as exporting jpeg files from the display and streaming looping gif files onto the display.
 

@@ -31,4 +31,4 @@ For now I plan to bundle the user space example graphics application within the 
 AJ Donich (me) - solo developer for all parts of the project
 
 # Schedule Page
-[Project Schedule](./Project-Schedule.md)   
+[Project Schedule](https://github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Project%E2%80%90Schedule)   

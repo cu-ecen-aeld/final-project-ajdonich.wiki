@@ -14,8 +14,7 @@ Yocto
 Embedded Linux platform: [Raspberry Pi 4 Model B](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf)  
 SPI drivable device: [ILI9341 240x320 TFT LCD Display](https://cdn-shop.adafruit.com/datasheets/ILI9341.pdf)  
   
-I currently own both of these pieces of hardware. Raspberry Pi is supported by Yocto and I am writing the module for the TFT display.  
-Note: I might also emulate [Raspberry Pi in QEMU](https://www.qemu.org/docs/master/system/arm/raspi.html) (also supported by Yocto) for initial dev.
+I currently own both of these pieces of hardware. Raspberry Pi is supported by Yocto and I am writing the module for the TFT display. Note: I might also emulate [Raspberry Pi in QEMU](https://www.qemu.org/docs/master/system/arm/raspi.html) (also supported by Yocto) for initial dev.
 
 ## Open Source Projects Used
 In the user space example graphics application I will probably use [OpenCV](https://github.com/opencv/opencv), [libjpeg](https://libjpeg.sourceforge.net/) or [stb](https://github.com/nothings/stb).

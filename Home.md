@@ -1,7 +1,9 @@
 # Project Overview
 
 ## Goals and Motivation
-Implement an SPI driver deployed on Raspberry Pi for a small TFT LCD display. Include file nodes in `/dev` and/or `/sys` to enable user space read/write access to the display. Implement an example user space application that reads and writes to the display through the driver, as a stretch goal perhaps including some graphics functions such as exporting jpeg files from the display and streaming looping gif files onto the display. I was motivated to choose an SPI driver for this project because it is a gold-standard embedded interface protocol that would be challenge enough and broadly applicable to other devices/systems.
+Implement an SPI driver deployed on Raspberry Pi for a small TFT LCD display. Include file nodes in `/dev` and/or `/sys` to enable user space read/write access to the display. Implement an example user space application that reads and writes to the display through the driver. As a stretch goal perhaps include some graphics functions such as exporting JPEG files from the display and streaming GIF files onto the display.  
+
+I was motivated to choose this project because I thought it would be complex enough to be challenging but still doable within three 1-week sprints, and hopefully have application to many other devices/systems because SPI is such a gold-standard embedded interface.
 
 ![spi_driver_diagram](https://github.com/ajdonich/spi-device-driver/blob/main/spi-driver-diagram.png)
 

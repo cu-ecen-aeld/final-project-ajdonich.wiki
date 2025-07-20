@@ -33,4 +33,8 @@ For now I plan to bundle the user space example graphics application within the 
 AJ Donich (me) - solo developer for all parts of the project
 
 # Schedule Page
-[Project Schedule](https://github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Project%E2%80%90Schedule)   
+Project Schedule: [github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Project-Schedule](https://github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Project%E2%80%90Schedule)  
+Project Board: [github.com/users/ajdonich/projects/SPI-TFT-Display-Driver-Raspberry-Pi](https://github.com/users/ajdonich/projects/1)  
+Project Issues: [github.com/ajdonich/spi-device-driver/issues](https://github.com/ajdonich/spi-device-driver/issues)  
+
+

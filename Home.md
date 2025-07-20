@@ -5,6 +5,8 @@ Implement an SPI driver deployed on Raspberry Pi for a small TFT LCD display. In
 Yocto
 
 # Hardware Platform
+![spi_driver_diagram](https://github.com/ajdonich/spi-device-driver/blob/main/spi-driver-diagram.png)  
+
 Embedded Linux platform: [Raspberry Pi 4 Model B](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf)  
 SPI drivable device: [ILI9341 240x320 TFT LCD Display](https://cdn-shop.adafruit.com/datasheets/ILI9341.pdf)  
 I currently own both of these pieces of hardware.  

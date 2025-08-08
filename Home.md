@@ -5,7 +5,7 @@ Implement an SPI driver deployed on Raspberry Pi for a small TFT LCD display. In
 
 I was motivated to choose this project because I thought it would be complex enough to be challenging but still doable within three 1-week sprints, and hopefully have application to many other devices/systems because SPI is such a gold-standard embedded interface.
 
-![spi_driver_diagram](https://github.com/ajdonich/spi-device-driver/blob/main/spi-driver-diagram.png)
+![spi_driver_diagram](https://github.com/cu-ecen-aeld/final-project-ajdonich/blob/main/spi-driver-diagram.png) 
 
 ## Target Build System
 Yocto

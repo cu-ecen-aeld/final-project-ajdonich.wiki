@@ -14,7 +14,7 @@ Yocto
 Embedded Linux platform: [Raspberry Pi 4 Model B](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf)  
 SPI drivable device: [ILI9341 240x320 TFT LCD Display](https://cdn-shop.adafruit.com/datasheets/ILI9341.pdf)  
   
-I currently own both of these pieces of hardware. Raspberry Pi is supported by Yocto and I am writing the module for the TFT display. Note: I might also emulate [Raspberry Pi in QEMU](https://www.qemu.org/docs/master/system/arm/raspi.html) (also supported by Yocto) for initial dev.
+I currently own both of these pieces of hardware. Raspberry Pi is supported by Yocto and I am writing the module for the TFT display.
 
 ## Open Source Projects Used
 In the user space example graphics application I used [AnimatedGIF](https://github.com/bitbank2/AnimatedGIF) to open and decode GIF files.
@@ -26,7 +26,7 @@ I will not wholly reuse any modules or other earlier assignment material, but I 
 I employed a device tree overlay, which has been discussed but not use in previous assignments yet. The graphics SPI interface programming I employ will be new and hasn't been discussed at all in this class.
 
 ## Shared Material
-I will likely copy/paste some basic structure from my own implementation of aesd-char-driver. I might borrow some of the assignment-6 yocto build scripts or other basic GitHub configuration.
+I copy/pasted some basic structure from my own implementation of aesd-char-driver.
 
 ## Source Code Organization
 The Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-ajdonich](https://github.com/cu-ecen-aeld/final-project-ajdonich)  

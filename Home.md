@@ -17,13 +17,13 @@ SPI drivable device: [ILI9341 240x320 TFT LCD Display](https://cdn-shop.adafruit
 I currently own both of these pieces of hardware. Raspberry Pi is supported by Yocto and I am writing the module for the TFT display. Note: I might also emulate [Raspberry Pi in QEMU](https://www.qemu.org/docs/master/system/arm/raspi.html) (also supported by Yocto) for initial dev.
 
 ## Open Source Projects Used
-In the user space example graphics application I will probably use [OpenCV](https://github.com/opencv/opencv), [libjpeg](https://libjpeg.sourceforge.net/) or [stb](https://github.com/nothings/stb).
+In the user space example graphics application I used [AnimatedGIF](https://github.com/bitbank2/AnimatedGIF) to open and decode GIF files.
 
 ## Previously Discussed Content
 I will not wholly reuse any modules or other earlier assignment material, but I will use what I learned in class about Yocto and char-driver module development. The chapter on SPI Device Drivers in *Linux Device Driver Development* by John Madieu is a primary source material for me for this project.
 
 ## New Content
-I plan to employ a device tree overlay, which has been discussed but not use in previous assignments yet. There has been miminal if any discussion about sysfs (`/sys`), which I might include for SPI/display status information. The graphics programming I employ will be new and hasn't been discussed at all in this class.
+I employed a device tree overlay, which has been discussed but not use in previous assignments yet. The graphics SPI interface programming I employ will be new and hasn't been discussed at all in this class.
 
 ## Shared Material
 I will likely copy/paste some basic structure from my own implementation of aesd-char-driver. I might borrow some of the assignment-6 yocto build scripts or other basic GitHub configuration.

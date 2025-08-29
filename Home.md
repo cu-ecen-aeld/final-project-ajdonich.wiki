@@ -31,10 +31,14 @@ I copy/pasted some basic structure from my own implementation of aesd-char-drive
 ## Source Code Organization
 The Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-ajdonich](https://github.com/cu-ecen-aeld/final-project-ajdonich)  
 The SPI driver module will be hosted at [https://github.com/ajdonich/spi-device-driver](https://github.com/ajdonich/spi-device-driver)   
-For now I plan to bundle the user space example graphics application within the SPI driver repo.
+I bundled the user space example graphics application within the SPI driver repo.
 
 ## Team project members:
 AJ Donich (me) - solo developer for all parts of the project
+
+## Final Video Demo
+Watch the video here: **[ECEA5307 Final Project - SPI Device Driver](https://youtu.be/Ar2Ma9GNPYA)**  
+Video outline: [https://github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Final-Project-Video)
 
 ## Schedule Page
 Project Schedule: [github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Project-Schedule](https://github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Project%E2%80%90Schedule)  

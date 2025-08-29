@@ -36,7 +36,7 @@ I bundled the user space example graphics application within the SPI driver repo
 ## Team project members:
 AJ Donich (me) - solo developer for all parts of the project
 
-## Final Video Demo
+## Student Video Demos
 Watch the video here: **[ECEA5307 Final Project - SPI Device Driver](https://youtu.be/Ar2Ma9GNPYA)**  
 Video outline: [https://github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-ajdonich/wiki/Final-Project-Video)
 
